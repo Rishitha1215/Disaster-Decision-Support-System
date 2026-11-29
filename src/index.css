@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* DSSAP Design System Tokens */
+    --dssap-forest: #173D35;
+    --dssap-forest-hover: #112F29;
+    --dssap-charcoal: #202A28;
+    --dssap-ivory: #F7F7F2;
+    --dssap-neutral: #ECEEE9;
+    --dssap-border: #D9DFD8;
+    --dssap-slate: #64716D;
+    --dssap-amber: #C58A37;
+    --dssap-critical: #B84A42;
+    --dssap-teal: #31877D;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--dssap-ivory);
+    color: var(--dssap-charcoal);
+    margin: 0;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    color: var(--dssap-charcoal);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp DSSAP GIS styling for Leaflet */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #ECEEE9;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 6px;
+  border: 1px solid #D9DFD8;
+  box-shadow: 0 4px 16px rgba(23, 61, 53, 0.14);
+}
+
+.leaflet-popup-content {
+  margin: 10px 12px;
+  font-size: 12px;
+  line-height: 1.48;
+  color: #202A28;
+}
+
+.leaflet-control-zoom a {
+  color: #173D35 !important;
+  border-color: #D9DFD8 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #F7F7F2 !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "UC-077 – AEGIS TWIN",
+  "description": "Quantum-powered disaster management, emergency resource allocation, shelter planning, and evacuation route optimisation platform for Coastal Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
