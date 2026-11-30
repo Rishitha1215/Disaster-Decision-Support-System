@@ -1,6 +1,6 @@
 r"""
 Real Qiskit QAOA (Quantum Approximate Optimisation Algorithm) Circuit Builder
-and Local Quantum Statevector Simulator for UC-077 – AEGIS TWIN.
+and Local Quantum Statevector Simulator for DSSAP — Disaster Decision Support System.
 
 Constructs authentic Qiskit QuantumCircuit objects with:
 - Hadamard superposition layer H^{\otimes n}

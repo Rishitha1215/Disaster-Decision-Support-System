@@ -10,3 +10,7 @@ coverage/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Keep uploaded chat screenshots out of git / GitHub Pages
+public/assets/aistudio/
+docs/assets/aistudio/

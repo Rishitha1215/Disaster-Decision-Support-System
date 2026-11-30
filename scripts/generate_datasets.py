@@ -1,5 +1,5 @@
 """
-UC-077 – AEGIS TWIN
+DSSAP — Disaster Decision Support System
 Reproducible Synthetic Disaster Management Dataset Generator for Coastal Andhra Pradesh.
 
 All generated records are explicitly labelled as SYNTHETIC DEMONSTRATION DATA
@@ -621,6 +621,6 @@ if __name__ == "__main__":
     project_root = Path(__file__).resolve().parent.parent
     data_dir = project_root / "data"
     summary = generate_all_datasets(data_dir)
-    print("UC-077 – AEGIS TWIN | Synthetic Datasets Generated Successfully:")
+    print("DSSAP — Disaster Decision Support System | Synthetic Datasets Generated Successfully:")
     for fname, count in summary.items():
         print(f"  - {fname}: {count} records ({DATA_CLASSIFICATION})")

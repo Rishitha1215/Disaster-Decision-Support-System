@@ -1,5 +1,5 @@
 """
-UC-077 – AEGIS TWIN FastAPI Backend Server
+DSSAP — Disaster Decision Support System FastAPI Backend Server
 Exposes disaster monitoring, synthetic dataset exploration, and genuine
 QUBO / Qiskit QAOA optimisation endpoints for Resource Allocation,
 Shelter Allocation, and Evacuation Route Planning.
@@ -7,6 +7,7 @@ Shelter Allocation, and Evacuation Route Planning.
 
 from __future__ import annotations
 
+import os
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from typing import Any, AsyncIterator, Dict, List, Optional
@@ -45,7 +46,7 @@ async def _lifespan(_app: FastAPI) -> AsyncIterator[None]:
 
 
 app = FastAPI(
-    title="UC-077 – AEGIS TWIN API",
+    title="DSSAP — Disaster Decision Support System API",
     description=(
         "Quantum-powered disaster management, emergency resource allocation, "
         "shelter allocation, and evacuation route optimisation API for Coastal Andhra Pradesh."
@@ -54,11 +55,19 @@ app = FastAPI(
     lifespan=_lifespan,
 )
 
+_extra_origins = [
+    origin.strip()
+    for origin in os.environ.get("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        "https://rishitha1215.github.io",
+        *_extra_origins,
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
@@ -116,7 +125,7 @@ def health_check() -> Dict[str, Any]:
     ensure_datasets_exist()
     return {
         "status": "operational",
-        "service": "UC-077 – AEGIS TWIN FastAPI Backend",
+        "service": "DSSAP — Disaster Decision Support System FastAPI Backend",
         "qiskit_version": qiskit.__version__,
         "quantum_simulator": "Qiskit Local Statevector QAOA Simulator",
         "datasets_available": len(DATASET_REGISTRY),

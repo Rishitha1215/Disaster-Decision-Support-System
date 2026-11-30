@@ -1,1 +1,1 @@
-"""FastAPI REST API package for UC-077 – AEGIS TWIN."""
+"""FastAPI REST API package for DSSAP — Disaster Decision Support System."""

@@ -1,0 +1,57 @@
+route_id,scenario_id,origin_district,destination_hub,via_nodes,total_distance_km,estimated_travel_time_min,max_flood_depth_m,road_damage_index,route_risk_score,accessibility_status,recommended_vehicle_type,corridor_capacity_per_hr,data_classification
+EVR-01-01,SCN-CYC-01,Visakhapatnam,Rajahmundry,Visakhapatnam -> Anakapalle -> Kakinada -> Rajahmundry,221.5,462.3,0.7,0.46,66.74,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-02,SCN-CYC-01,Visakhapatnam,Anakapalle,Visakhapatnam -> Anakapalle,34.2,54.8,0.39,0.35,23.57,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-03,SCN-CYC-01,Kakinada,Rajahmundry,Kakinada -> Rajahmundry,64.5,96.2,0.6,0.35,30.65,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-04,SCN-CYC-01,Kakinada,Eluru,Kakinada -> Rajahmundry -> Eluru,153.1,186.1,0.6,0.225,33.77,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-05,SCN-CYC-01,Amalapuram,Rajahmundry,Amalapuram -> Rajahmundry,62.4,94.0,0.53,0.35,29.26,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-06,SCN-CYC-01,Amalapuram,Vijayawada,Amalapuram -> Rajahmundry -> Eluru -> Vijayawada,210.4,245.6,0.53,0.183,36.04,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-07,SCN-CYC-01,Machilipatnam,Vijayawada,Machilipatnam -> Vijayawada,69.8,107.0,0.44,0.35,28.78,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-08,SCN-CYC-01,Machilipatnam,Eluru,Machilipatnam -> Eluru,74.2,115.4,0.47,0.35,30.0,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-09,SCN-CYC-01,Bapatla,Guntur,Bapatla -> Guntur,52.6,53.9,0.28,0.1,12.84,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-10,SCN-CYC-01,Bapatla,Tenali,Bapatla -> Tenali,44.8,48.8,0.22,0.1,11.37,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-11,SCN-CYC-01,Bapatla,Vijayawada,Bapatla -> Tenali -> Vijayawada,81.0,84.7,0.22,0.1,14.37,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-12,SCN-CYC-01,Ongole,Guntur,Ongole -> Guntur,108.4,107.7,0.22,0.1,16.28,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-13,SCN-CYC-01,Nellore,Guntur,Nellore -> Kavali -> Ongole -> Guntur,234.4,245.3,0.24,0.1,28.1,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-01-14,SCN-CYC-01,Srikakulam,Anakapalle,Srikakulam -> Visakhapatnam -> Anakapalle,138.7,336.2,1.19,0.515,66.64,Restricted,High-Clearance Rescue Trucks,680,SYNTHETIC DEMONSTRATION DATA
+EVR-02-01,SCN-CYC-02,Visakhapatnam,Rajahmundry,Visakhapatnam -> Anakapalle -> Kakinada -> Rajahmundry,221.5,349.9,0.59,0.35,51.62,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-02,SCN-CYC-02,Visakhapatnam,Anakapalle,Visakhapatnam -> Anakapalle,34.2,58.0,0.59,0.35,27.29,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-03,SCN-CYC-02,Kakinada,Rajahmundry,Kakinada -> Rajahmundry,64.5,98.6,0.34,0.35,26.35,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-04,SCN-CYC-02,Kakinada,Eluru,Kakinada -> Rajahmundry -> Eluru,153.1,189.6,0.34,0.225,29.56,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-05,SCN-CYC-02,Amalapuram,Rajahmundry,Amalapuram -> Rajahmundry,62.4,69.2,0.29,0.1,14.29,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-06,SCN-CYC-02,Amalapuram,Vijayawada,Amalapuram -> Rajahmundry -> Eluru -> Vijayawada,210.4,221.4,0.29,0.1,26.97,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-07,SCN-CYC-02,Machilipatnam,Vijayawada,Machilipatnam -> Vijayawada,69.8,71.7,0.23,0.1,13.46,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-08,SCN-CYC-02,Machilipatnam,Eluru,Machilipatnam -> Eluru,74.2,78.0,0.25,0.1,14.33,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-09,SCN-CYC-02,Bapatla,Guntur,Bapatla -> Guntur,52.6,53.5,0.14,0.1,10.38,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-10,SCN-CYC-02,Bapatla,Tenali,Bapatla -> Tenali,44.8,45.0,0.13,0.1,9.5,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-11,SCN-CYC-02,Bapatla,Vijayawada,Bapatla -> Tenali -> Vijayawada,81.0,85.4,0.13,0.1,12.87,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-12,SCN-CYC-02,Ongole,Guntur,Ongole -> Guntur,108.4,118.0,0.14,0.1,15.76,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-13,SCN-CYC-02,Nellore,Guntur,Nellore -> Kavali -> Ongole -> Guntur,234.4,252.4,0.19,0.1,27.82,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-02-14,SCN-CYC-02,Srikakulam,Anakapalle,Srikakulam -> Visakhapatnam -> Anakapalle,138.7,326.3,1.39,0.515,69.27,Restricted,High-Clearance Rescue Trucks,680,SYNTHETIC DEMONSTRATION DATA
+EVR-03-01,SCN-FLD-03,Visakhapatnam,Rajahmundry,Visakhapatnam -> Anakapalle -> Kakinada -> Rajahmundry,221.5,326.8,0.56,0.267,46.27,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-02,SCN-FLD-03,Visakhapatnam,Anakapalle,Visakhapatnam -> Anakapalle,34.2,36.8,0.26,0.1,11.07,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-03,SCN-FLD-03,Kakinada,Rajahmundry,Kakinada -> Rajahmundry,64.5,103.6,0.56,0.35,30.58,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-04,SCN-FLD-03,Kakinada,Eluru,Kakinada -> Rajahmundry -> Eluru,153.1,197.8,0.56,0.225,34.05,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-05,SCN-FLD-03,Amalapuram,Rajahmundry,Amalapuram -> Rajahmundry,62.4,98.4,0.57,0.35,30.32,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-06,SCN-FLD-03,Amalapuram,Vijayawada,Amalapuram -> Rajahmundry -> Eluru -> Vijayawada,210.4,251.3,0.57,0.183,37.21,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-07,SCN-FLD-03,Machilipatnam,Vijayawada,Machilipatnam -> Vijayawada,69.8,114.7,0.66,0.35,33.23,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-08,SCN-FLD-03,Machilipatnam,Eluru,Machilipatnam -> Eluru,74.2,180.7,0.91,0.68,54.61,Restricted,High-Clearance Rescue Trucks,680,SYNTHETIC DEMONSTRATION DATA
+EVR-03-09,SCN-FLD-03,Bapatla,Guntur,Bapatla -> Guntur,52.6,89.4,0.59,0.35,29.91,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-10,SCN-FLD-03,Bapatla,Tenali,Bapatla -> Tenali,44.8,117.2,0.86,0.68,48.45,Restricted,High-Clearance Rescue Trucks,680,SYNTHETIC DEMONSTRATION DATA
+EVR-03-11,SCN-FLD-03,Bapatla,Vijayawada,Bapatla -> Tenali -> Vijayawada,81.0,153.8,0.86,0.39,41.35,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-12,SCN-FLD-03,Ongole,Guntur,Ongole -> Guntur,108.4,263.2,0.7,0.68,57.85,Restricted,High-Clearance Rescue Trucks,680,SYNTHETIC DEMONSTRATION DATA
+EVR-03-13,SCN-FLD-03,Nellore,Guntur,Nellore -> Kavali -> Ongole -> Guntur,234.4,458.0,0.7,0.46,66.38,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-03-14,SCN-FLD-03,Srikakulam,Anakapalle,Srikakulam -> Visakhapatnam -> Anakapalle,138.7,288.3,0.84,0.39,52.21,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-01,SCN-CYC-04,Visakhapatnam,Rajahmundry,Visakhapatnam -> Anakapalle -> Kakinada -> Rajahmundry,221.5,273.5,0.35,0.183,35.25,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-02,SCN-CYC-04,Visakhapatnam,Anakapalle,Visakhapatnam -> Anakapalle,34.2,35.3,0.19,0.1,9.73,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-03,SCN-CYC-04,Kakinada,Rajahmundry,Kakinada -> Rajahmundry,64.5,105.8,0.35,0.35,27.12,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-04,SCN-CYC-04,Kakinada,Eluru,Kakinada -> Rajahmundry -> Eluru,153.1,195.5,0.35,0.225,30.22,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-05,SCN-CYC-04,Amalapuram,Rajahmundry,Amalapuram -> Rajahmundry,62.4,66.5,0.25,0.1,13.37,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-06,SCN-CYC-04,Amalapuram,Vijayawada,Amalapuram -> Rajahmundry -> Eluru -> Vijayawada,210.4,214.8,0.25,0.1,25.73,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-07,SCN-CYC-04,Machilipatnam,Vijayawada,Machilipatnam -> Vijayawada,69.8,104.8,0.56,0.35,30.68,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-08,SCN-CYC-04,Machilipatnam,Eluru,Machilipatnam -> Eluru,74.2,123.4,0.43,0.35,29.98,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-09,SCN-CYC-04,Bapatla,Guntur,Bapatla -> Guntur,52.6,83.9,0.52,0.35,28.24,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-10,SCN-CYC-04,Bapatla,Tenali,Bapatla -> Tenali,44.8,71.9,0.55,0.35,27.76,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-11,SCN-CYC-04,Bapatla,Vijayawada,Bapatla -> Tenali -> Vijayawada,81.0,111.8,0.55,0.225,26.71,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-12,SCN-CYC-04,Ongole,Guntur,Ongole -> Guntur,108.4,183.1,0.5,0.35,36.16,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-13,SCN-CYC-04,Nellore,Guntur,Nellore -> Kavali -> Ongole -> Guntur,234.4,378.1,0.5,0.35,52.41,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA
+EVR-04-14,SCN-CYC-04,Srikakulam,Anakapalle,Srikakulam -> Visakhapatnam -> Anakapalle,138.7,195.4,0.43,0.225,31.6,Operational,Evacuation Buses & Ambulances,1850,SYNTHETIC DEMONSTRATION DATA

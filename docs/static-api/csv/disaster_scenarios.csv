@@ -1,0 +1,33 @@
+scenario_id,scenario_name,district,latitude,longitude,disaster_type,rainfall_mm,wind_speed_kmph,flood_depth_m,affected_population,severity_level,estimated_response_time_min,data_classification
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Visakhapatnam,17.6868,83.2185,Severe Cyclonic Storm & Coastal Flood,174.0,76.1,1.31,32146,Moderate,69.2,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Kakinada,16.9891,82.2475,Severe Cyclonic Storm & Coastal Flood,282.3,161.6,2.42,42394,Critical,103.5,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Machilipatnam,16.1875,81.1389,Severe Cyclonic Storm & Coastal Flood,161.7,85.4,1.43,21892,Moderate,71.7,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Bapatla,15.9044,80.4675,Severe Cyclonic Storm & Coastal Flood,93.8,58.3,0.94,16403,Moderate,62.6,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Ongole,15.5057,80.0499,Severe Cyclonic Storm & Coastal Flood,78.8,47.3,0.68,10566,Low,55.8,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Nellore,14.4426,79.9865,Severe Cyclonic Storm & Coastal Flood,60.0,37.2,0.64,10756,Low,,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Srikakulam,18.2949,83.8938,Severe Cyclonic Storm & Coastal Flood,93.7,53.8,0.97,12720,Moderate,64.2,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-01,Severe Cyclone Sim-Vayu (Central Coast Landfall),Amalapuram,16.5775,82.0031,Severe Cyclonic Storm & Coastal Flood,188.2,112.4,1.77,32583,High,83.3,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Visakhapatnam,17.6868,83.2185,Very Severe Cyclonic Storm,280.2,150.6,1.93,69942,Critical,91.6,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Kakinada,16.9891,82.2475,Very Severe Cyclonic Storm,162.4,96.4,1.09,36733,Moderate,61.3,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Machilipatnam,16.1875,81.1389,Very Severe Cyclonic Storm,103.0,50.3,0.7,16303,Low,50.0,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Bapatla,15.9044,80.4675,Very Severe Cyclonic Storm,68.9,37.9,0.42,10807,Low,45.4,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Ongole,15.5057,80.0499,Very Severe Cyclonic Storm,81.7,40.7,0.53,8702,Low,54.1,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Nellore,14.4426,79.9865,Very Severe Cyclonic Storm,83.2,43.7,0.47,13003,Low,44.3,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Srikakulam,18.2949,83.8938,Very Severe Cyclonic Storm,200.1,126.3,1.18,23514,High,67.3,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-02,Very Severe Cyclone Sim-Sagar (North Coast Impact),Amalapuram,16.5775,82.0031,Very Severe Cyclonic Storm,166.6,89.9,0.93,20861,Moderate,57.8,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Visakhapatnam,17.6868,83.2185,Riverine & Delta Flash Flood,98.5,28.0,1.06,14262,Low,63.9,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Kakinada,16.9891,82.2475,Riverine & Delta Flash Flood,170.6,44.2,1.65,28225,Moderate,79.6,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Machilipatnam,16.1875,81.1389,Riverine & Delta Flash Flood,335.7,73.1,2.92,44458,Critical,110.5,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Bapatla,15.9044,80.4675,Riverine & Delta Flash Flood,,55.1,2.51,22374,High,91.0,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Ongole,15.5057,80.0499,Riverine & Delta Flash Flood,192.1,44.7,1.96,16980,High,81.1,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Nellore,14.4426,79.9865,Riverine & Delta Flash Flood,135.0,30.0,1.41,16428,Moderate,72.1,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Srikakulam,18.2949,83.8938,Riverine & Delta Flash Flood,73.4,28.0,0.86,6708,Low,50.0,SYNTHETIC DEMONSTRATION DATA
+SCN-FLD-03,Krishna-Godavari Delta Flood Surge,Amalapuram,16.5775,82.0031,Riverine & Delta Flash Flood,242.5,49.9,1.89,24554,High,83.2,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Visakhapatnam,17.6868,83.2185,Cyclonic Storm & Storm Surge,60.0,34.6,0.53,11004,Low,55.5,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Kakinada,16.9891,82.2475,Cyclonic Storm & Storm Surge,108.3,53.4,0.97,18043,Moderate,60.2,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Machilipatnam,16.1875,81.1389,Cyclonic Storm & Storm Surge,196.1,96.3,1.93,27574,High,86.6,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Bapatla,15.9044,80.4675,Cyclonic Storm & Storm Surge,274.2,131.8,2.15,33229,Critical,84.7,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Ongole,15.5057,80.0499,Cyclonic Storm & Storm Surge,169.9,113.2,1.61,22812,High,80.1,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Nellore,14.4426,79.9865,Cyclonic Storm & Storm Surge,136.3,61.5,1.28,22188,Moderate,63.2,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Srikakulam,18.2949,83.8938,Cyclonic Storm & Storm Surge,57.0,31.2,0.53,6958,Low,52.3,SYNTHETIC DEMONSTRATION DATA
+SCN-CYC-04,South Coastal Cyclone Sim-Neelam,Amalapuram,16.5775,82.0031,Cyclonic Storm & Storm Surge,120.6,63.3,0.92,14639,Moderate,63.3,SYNTHETIC DEMONSTRATION DATA

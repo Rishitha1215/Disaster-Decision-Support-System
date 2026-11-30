@@ -1,6 +1,6 @@
 """
 Data preprocessing, missing-value imputation, validation, and Scikit-learn
-based composite disaster severity scoring for UC-077 – AEGIS TWIN.
+based composite disaster severity scoring for DSSAP — Disaster Decision Support System.
 """
 
 from __future__ import annotations

@@ -1,5 +1,5 @@
 """
-Dataset loader and schema validator for UC-077 – AEGIS TWIN.
+Dataset loader and schema validator for DSSAP — Disaster Decision Support System.
 Ensures all 7 synthetic CSV datasets exist, handles missing values cleanly,
 and enforces strict path confinement for CSV downloads.
 """

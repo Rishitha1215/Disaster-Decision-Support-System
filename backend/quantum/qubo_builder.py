@@ -1,6 +1,6 @@
 """
 Mathematical QUBO (Quadratic Unconstrained Binary Optimisation) formulation
-and exact QUBO-to-Ising Hamiltonian mapping for UC-077 – AEGIS TWIN.
+and exact QUBO-to-Ising Hamiltonian mapping for DSSAP — Disaster Decision Support System.
 
 Minimises:
     E(x) = sum_i Q[i,i] x_i + sum_{i<j} Q[i,j] x_i x_j + offset

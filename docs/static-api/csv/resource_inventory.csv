@@ -1,0 +1,37 @@
+resource_id,resource_type,available_quantity,unit,storage_location,depot_city,latitude,longitude,transportation_capacity,operational_status,replenishment_time_hours,unit_transport_cost_inr,data_classification
+RES-001,Food Packets,29585,packets,Vijayawada Central Depot,Vijayawada,16.5062,80.648,5629,Operational,8.8,40.79,SYNTHETIC DEMONSTRATION DATA
+RES-002,Drinking Water,47212,liters,Vijayawada Central Depot,Vijayawada,16.5062,80.648,21014,Operational,8.3,13.35,SYNTHETIC DEMONSTRATION DATA
+RES-003,Medical Kits,2364,kits,Vijayawada Central Depot,Vijayawada,16.5062,80.648,1395,Operational,6.5,195.09,SYNTHETIC DEMONSTRATION DATA
+RES-004,Ambulances,22,units,Vijayawada Central Depot,Vijayawada,16.5062,80.648,12,Operational,2.6,1484.34,SYNTHETIC DEMONSTRATION DATA
+RES-005,Rescue Teams,13,teams,Vijayawada Central Depot,Vijayawada,16.5062,80.648,6,Limited,7.1,3171.59,SYNTHETIC DEMONSTRATION DATA
+RES-006,Water Pumps,31,units,Vijayawada Central Depot,Vijayawada,16.5062,80.648,8,Limited,12.8,975.76,SYNTHETIC DEMONSTRATION DATA
+RES-007,Food Packets,26142,packets,Visakhapatnam Regional Hub,Visakhapatnam,17.6868,83.2185,7860,Operational,8.7,42.55,SYNTHETIC DEMONSTRATION DATA
+RES-008,Drinking Water,88906,liters,Visakhapatnam Regional Hub,Visakhapatnam,17.6868,83.2185,15495,Limited,7.5,13.78,SYNTHETIC DEMONSTRATION DATA
+RES-009,Medical Kits,4614,kits,Visakhapatnam Regional Hub,Visakhapatnam,17.6868,83.2185,890,Limited,10.3,173.36,SYNTHETIC DEMONSTRATION DATA
+RES-010,Ambulances,10,units,Visakhapatnam Regional Hub,Visakhapatnam,17.6868,83.2185,16,Maintenance,5.7,1352.69,SYNTHETIC DEMONSTRATION DATA
+RES-011,Rescue Teams,7,teams,Visakhapatnam Regional Hub,Visakhapatnam,17.6868,83.2185,4,Operational,9.9,3066.05,SYNTHETIC DEMONSTRATION DATA
+RES-012,Water Pumps,12,units,Visakhapatnam Regional Hub,Visakhapatnam,17.6868,83.2185,10,Maintenance,,917.13,SYNTHETIC DEMONSTRATION DATA
+RES-013,Food Packets,31374,packets,Rajahmundry NDRF Staging,Rajahmundry,17.0005,81.804,5043,Operational,6.5,40.13,SYNTHETIC DEMONSTRATION DATA
+RES-014,Drinking Water,88672,liters,Rajahmundry NDRF Staging,Rajahmundry,17.0005,81.804,13509,Operational,6.2,13.66,SYNTHETIC DEMONSTRATION DATA
+RES-015,Medical Kits,2296,kits,Rajahmundry NDRF Staging,Rajahmundry,17.0005,81.804,777,Operational,6.7,180.77,SYNTHETIC DEMONSTRATION DATA
+RES-016,Ambulances,19,units,Rajahmundry NDRF Staging,Rajahmundry,17.0005,81.804,16,Operational,4.3,1374.94,SYNTHETIC DEMONSTRATION DATA
+RES-017,Rescue Teams,14,teams,Rajahmundry NDRF Staging,Rajahmundry,17.0005,81.804,9,Operational,5.9,3409.23,SYNTHETIC DEMONSTRATION DATA
+RES-018,Water Pumps,8,units,Rajahmundry NDRF Staging,Rajahmundry,17.0005,81.804,7,Maintenance,13.9,1034.26,SYNTHETIC DEMONSTRATION DATA
+RES-019,Food Packets,20738,packets,Guntur State Warehouse,Guntur,16.3067,80.4365,6727,Operational,7.5,39.24,SYNTHETIC DEMONSTRATION DATA
+RES-020,Drinking Water,87041,liters,Guntur State Warehouse,Guntur,16.3067,80.4365,19104,Operational,7.9,13.95,SYNTHETIC DEMONSTRATION DATA
+RES-021,Medical Kits,3989,kits,Guntur State Warehouse,Guntur,16.3067,80.4365,1151,Operational,11.7,195.64,SYNTHETIC DEMONSTRATION DATA
+RES-022,Ambulances,13,units,Guntur State Warehouse,Guntur,16.3067,80.4365,16,Limited,4.4,1534.94,SYNTHETIC DEMONSTRATION DATA
+RES-023,Rescue Teams,16,teams,Guntur State Warehouse,Guntur,16.3067,80.4365,4,Operational,8.5,3294.9,SYNTHETIC DEMONSTRATION DATA
+RES-024,Water Pumps,20,units,Guntur State Warehouse,Guntur,16.3067,80.4365,15,Operational,6.4,996.38,SYNTHETIC DEMONSTRATION DATA
+RES-025,Food Packets,33707,packets,Eluru Logistics Base,Eluru,16.7107,81.0952,7707,Operational,6.0,39.84,SYNTHETIC DEMONSTRATION DATA
+RES-026,Drinking Water,63045,liters,Eluru Logistics Base,Eluru,16.7107,81.0952,22806,Operational,5.8,14.35,SYNTHETIC DEMONSTRATION DATA
+RES-027,Medical Kits,2589,kits,Eluru Logistics Base,Eluru,16.7107,81.0952,1338,Operational,11.8,182.34,SYNTHETIC DEMONSTRATION DATA
+RES-028,Ambulances,10,units,Eluru Logistics Base,Eluru,16.7107,81.0952,8,Maintenance,5.7,1548.13,SYNTHETIC DEMONSTRATION DATA
+RES-029,Rescue Teams,8,teams,Eluru Logistics Base,Eluru,16.7107,81.0952,10,Operational,7.0,3020.41,SYNTHETIC DEMONSTRATION DATA
+RES-030,Water Pumps,7,units,Eluru Logistics Base,Eluru,16.7107,81.0952,6,Maintenance,11.5,971.77,SYNTHETIC DEMONSTRATION DATA
+RES-031,Food Packets,30097,packets,Nellore South Command,Nellore,14.4426,79.9865,5173,Limited,9.8,40.6,SYNTHETIC DEMONSTRATION DATA
+RES-032,Drinking Water,54158,liters,Nellore South Command,Nellore,14.4426,79.9865,20288,Operational,3.8,13.96,SYNTHETIC DEMONSTRATION DATA
+RES-033,Medical Kits,4695,kits,Nellore South Command,Nellore,14.4426,79.9865,1346,Operational,9.0,180.89,SYNTHETIC DEMONSTRATION DATA
+RES-034,Ambulances,17,units,Nellore South Command,Nellore,14.4426,79.9865,8,Operational,3.0,1539.22,SYNTHETIC DEMONSTRATION DATA
+RES-035,Rescue Teams,8,teams,Nellore South Command,Nellore,14.4426,79.9865,8,Operational,5.3,3012.45,SYNTHETIC DEMONSTRATION DATA
+RES-036,Water Pumps,29,units,Nellore South Command,Nellore,14.4426,79.9865,12,Operational,5.3,904.63,SYNTHETIC DEMONSTRATION DATA

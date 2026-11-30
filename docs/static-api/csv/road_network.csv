@@ -1,0 +1,97 @@
+road_id,scenario_id,corridor_name,start_location,end_location,start_lat,start_lon,end_lat,end_lon,distance_km,road_condition,flood_depth_m,estimated_travel_time_min,vehicle_accessibility,bridge_status,data_classification
+RD-01-01,SCN-CYC-01,NH-16 Coastal Corridor,Srikakulam,Visakhapatnam,18.2949,83.8938,17.6868,83.2185,104.5,Damaged,1.19,281.4,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-01-02,SCN-CYC-01,NH-16 West Bypass,Visakhapatnam,Anakapalle,17.6868,83.2185,17.6913,83.0039,34.2,Waterlogged,0.39,54.8,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-03,SCN-CYC-01,NH-16 / SH-39 Link,Anakapalle,Kakinada,17.6913,83.0039,16.9891,82.2475,122.8,Damaged,0.7,311.3,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-01-04,SCN-CYC-01,Coastal Beach Road,Visakhapatnam,Kakinada,17.6868,83.2185,16.9891,82.2475,156.4,Blocked,1.97,1208.1,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-01-05,SCN-CYC-01,NH-216A Inland Link,Kakinada,Rajahmundry,16.9891,82.2475,17.0005,81.804,64.5,Waterlogged,0.6,96.2,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-06,SCN-CYC-01,NH-216 Delta Highway,Kakinada,Amalapuram,16.9891,82.2475,16.5775,82.0031,58.2,Blocked,1.57,418.7,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-01-07,SCN-CYC-01,SH-102 Konaseema Bridge,Amalapuram,Rajahmundry,16.5775,82.0031,17.0005,81.804,62.4,Waterlogged,0.53,94.0,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-08,SCN-CYC-01,NH-16 Inland Arterial,Rajahmundry,Eluru,17.0005,81.804,16.7107,81.0952,88.6,Operational,0.06,89.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-09,SCN-CYC-01,NH-16 Trunk Highway,Eluru,Vijayawada,16.7107,81.0952,16.5062,80.648,59.4,Operational,0.05,61.7,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-10,SCN-CYC-01,NH-216 Coastal Strip,Amalapuram,Machilipatnam,16.5775,82.0031,16.1875,81.1389,118.5,Damaged,1.08,292.6,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-01-11,SCN-CYC-01,SH-44 Inland Connector,Machilipatnam,Eluru,16.1875,81.1389,16.7107,81.0952,74.2,Waterlogged,0.47,115.4,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-12,SCN-CYC-01,NH-65 Evacuation Arterial,Machilipatnam,Vijayawada,16.1875,81.1389,16.5062,80.648,69.8,Waterlogged,0.44,107.0,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-13,SCN-CYC-01,NH-16 Capital Expressway,Vijayawada,Guntur,16.5062,80.648,16.3067,80.4365,34.6,Operational,0.06,34.8,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-14,SCN-CYC-01,SH-48 Krishna Embankment,Vijayawada,Tenali,16.5062,80.648,16.2428,80.64,36.2,Operational,0.05,35.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-15,SCN-CYC-01,SH-2 Inland Link,Tenali,Guntur,16.2428,80.64,16.3067,80.4365,27.4,Operational,0.05,28.3,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-16,SCN-CYC-01,NH-216 Repalle Coastal Rd,Machilipatnam,Bapatla,16.1875,81.1389,15.9044,80.4675,96.4,Damaged,0.92,243.1,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-01-17,SCN-CYC-01,SH-48 North Inland,Bapatla,Tenali,15.9044,80.4675,16.2428,80.64,44.8,Operational,0.22,48.8,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-18,SCN-CYC-01,SH-48 / NH-16 Link,Bapatla,Guntur,15.9044,80.4675,16.3067,80.4365,52.6,Operational,0.28,53.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-19,SCN-CYC-01,NH-216 South Coastal,Bapatla,Ongole,15.9044,80.4675,15.5057,80.0499,73.5,Waterlogged,0.62,114.7,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-20,SCN-CYC-01,NH-16 Inland Expressway,Guntur,Ongole,16.3067,80.4365,15.5057,80.0499,108.4,Operational,0.22,107.7,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-21,SCN-CYC-01,NH-16 South Corridor,Ongole,Kavali,15.5057,80.0499,14.9142,79.9944,69.2,Operational,0.24,77.2,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-22,SCN-CYC-01,NH-16 Nellore Approach,Kavali,Nellore,14.9142,79.9944,14.4426,79.9865,56.8,Operational,0.22,60.4,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-23,SCN-CYC-01,Coastal State Highway,Ongole,Nellore,15.5057,80.0499,14.4426,79.9865,124.5,Waterlogged,0.61,211.0,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-01-24,SCN-CYC-01,Inner Ring Bypass,Eluru,Guntur,16.7107,81.0952,16.3067,80.4365,91.2,Operational,0.05,92.0,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-01,SCN-CYC-02,NH-16 Coastal Corridor,Srikakulam,Visakhapatnam,18.2949,83.8938,17.6868,83.2185,104.5,Damaged,1.39,268.3,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-02-02,SCN-CYC-02,NH-16 West Bypass,Visakhapatnam,Anakapalle,17.6868,83.2185,17.6913,83.0039,34.2,Waterlogged,0.59,58.0,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-03,SCN-CYC-02,NH-16 / SH-39 Link,Anakapalle,Kakinada,17.6913,83.0039,16.9891,82.2475,122.8,Waterlogged,0.31,193.3,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-04,SCN-CYC-02,Coastal Beach Road,Visakhapatnam,Kakinada,17.6868,83.2185,16.9891,82.2475,156.4,Damaged,1.32,421.2,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-02-05,SCN-CYC-02,NH-216A Inland Link,Kakinada,Rajahmundry,16.9891,82.2475,17.0005,81.804,64.5,Waterlogged,0.34,98.6,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-06,SCN-CYC-02,NH-216 Delta Highway,Kakinada,Amalapuram,16.9891,82.2475,16.5775,82.0031,58.2,Damaged,1.04,141.4,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-02-07,SCN-CYC-02,SH-102 Konaseema Bridge,Amalapuram,Rajahmundry,16.5775,82.0031,17.0005,81.804,62.4,Operational,0.29,69.2,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-08,SCN-CYC-02,NH-16 Inland Arterial,Rajahmundry,Eluru,17.0005,81.804,16.7107,81.0952,88.6,Operational,0.06,91.0,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-09,SCN-CYC-02,NH-16 Trunk Highway,Eluru,Vijayawada,16.7107,81.0952,16.5062,80.648,59.4,Operational,0.04,61.2,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-10,SCN-CYC-02,NH-216 Coastal Strip,Amalapuram,Machilipatnam,16.5775,82.0031,16.1875,81.1389,118.5,Waterlogged,0.6,195.1,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-11,SCN-CYC-02,SH-44 Inland Connector,Machilipatnam,Eluru,16.1875,81.1389,16.7107,81.0952,74.2,Operational,0.25,78.0,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-12,SCN-CYC-02,NH-65 Evacuation Arterial,Machilipatnam,Vijayawada,16.1875,81.1389,16.5062,80.648,69.8,Operational,0.23,71.7,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-13,SCN-CYC-02,NH-16 Capital Expressway,Vijayawada,Guntur,16.5062,80.648,16.3067,80.4365,34.6,Operational,0.04,34.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-14,SCN-CYC-02,SH-48 Krishna Embankment,Vijayawada,Tenali,16.5062,80.648,16.2428,80.64,36.2,Operational,0.06,40.4,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-15,SCN-CYC-02,SH-2 Inland Link,Tenali,Guntur,16.2428,80.64,16.3067,80.4365,27.4,Operational,0.04,28.8,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-16,SCN-CYC-02,NH-216 Repalle Coastal Rd,Machilipatnam,Bapatla,16.1875,81.1389,15.9044,80.4675,96.4,Waterlogged,0.65,149.9,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-17,SCN-CYC-02,SH-48 North Inland,Bapatla,Tenali,15.9044,80.4675,16.2428,80.64,44.8,Operational,0.13,45.0,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-18,SCN-CYC-02,SH-48 / NH-16 Link,Bapatla,Guntur,15.9044,80.4675,16.3067,80.4365,52.6,Operational,0.14,53.5,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-19,SCN-CYC-02,NH-216 South Coastal,Bapatla,Ongole,15.9044,80.4675,15.5057,80.0499,73.5,Waterlogged,0.38,109.2,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-20,SCN-CYC-02,NH-16 Inland Expressway,Guntur,Ongole,16.3067,80.4365,15.5057,80.0499,108.4,Operational,0.14,118.0,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-21,SCN-CYC-02,NH-16 South Corridor,Ongole,Kavali,15.5057,80.0499,14.9142,79.9944,69.2,Operational,0.19,71.5,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-22,SCN-CYC-02,NH-16 Nellore Approach,Kavali,Nellore,14.9142,79.9944,14.4426,79.9865,56.8,Operational,0.13,62.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-23,SCN-CYC-02,Coastal State Highway,Ongole,Nellore,15.5057,80.0499,14.4426,79.9865,124.5,Waterlogged,0.45,186.9,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-02-24,SCN-CYC-02,Inner Ring Bypass,Eluru,Guntur,16.7107,81.0952,16.3067,80.4365,91.2,Operational,0.06,90.5,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-01,SCN-FLD-03,NH-16 Coastal Corridor,Srikakulam,Visakhapatnam,18.2949,83.8938,17.6868,83.2185,104.5,Damaged,0.84,251.5,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-03-02,SCN-FLD-03,NH-16 West Bypass,Visakhapatnam,Anakapalle,17.6868,83.2185,17.6913,83.0039,34.2,Operational,0.26,36.8,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-03,SCN-FLD-03,NH-16 / SH-39 Link,Anakapalle,Kakinada,17.6913,83.0039,16.9891,82.2475,122.8,Waterlogged,0.55,186.4,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-04,SCN-FLD-03,Coastal Beach Road,Visakhapatnam,Kakinada,17.6868,83.2185,16.9891,82.2475,156.4,Damaged,1.08,392.7,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-03-05,SCN-FLD-03,NH-216A Inland Link,Kakinada,Rajahmundry,16.9891,82.2475,17.0005,81.804,64.5,Waterlogged,0.56,103.6,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-06,SCN-FLD-03,NH-216 Delta Highway,Kakinada,Amalapuram,16.9891,82.2475,16.5775,82.0031,58.2,Blocked,1.83,466.9,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-03-07,SCN-FLD-03,SH-102 Konaseema Bridge,Amalapuram,Rajahmundry,16.5775,82.0031,17.0005,81.804,62.4,Waterlogged,0.57,98.4,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-08,SCN-FLD-03,NH-16 Inland Arterial,Rajahmundry,Eluru,17.0005,81.804,16.7107,81.0952,88.6,Operational,0.06,94.2,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-09,SCN-FLD-03,NH-16 Trunk Highway,Eluru,Vijayawada,16.7107,81.0952,16.5062,80.648,59.4,Operational,0.06,58.7,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-10,SCN-FLD-03,NH-216 Coastal Strip,Amalapuram,Machilipatnam,16.5775,82.0031,16.1875,81.1389,118.5,Blocked,2.38,901.2,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-03-11,SCN-FLD-03,SH-44 Inland Connector,Machilipatnam,Eluru,16.1875,81.1389,16.7107,81.0952,74.2,Damaged,0.91,180.7,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-03-12,SCN-FLD-03,NH-65 Evacuation Arterial,Machilipatnam,Vijayawada,16.1875,81.1389,16.5062,80.648,69.8,Waterlogged,0.66,114.7,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-13,SCN-FLD-03,NH-16 Capital Expressway,Vijayawada,Guntur,16.5062,80.648,16.3067,80.4365,34.6,Operational,0.05,33.8,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-14,SCN-FLD-03,SH-48 Krishna Embankment,Vijayawada,Tenali,16.5062,80.648,16.2428,80.64,36.2,Operational,0.06,36.6,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-15,SCN-FLD-03,SH-2 Inland Link,Tenali,Guntur,16.2428,80.64,16.3067,80.4365,27.4,Operational,0.05,27.6,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-16,SCN-FLD-03,NH-216 Repalle Coastal Rd,Machilipatnam,Bapatla,16.1875,81.1389,15.9044,80.4675,96.4,Blocked,2.37,780.4,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-03-17,SCN-FLD-03,SH-48 North Inland,Bapatla,Tenali,15.9044,80.4675,16.2428,80.64,44.8,Damaged,0.86,117.2,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-03-18,SCN-FLD-03,SH-48 / NH-16 Link,Bapatla,Guntur,15.9044,80.4675,16.3067,80.4365,52.6,Waterlogged,0.59,89.4,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-19,SCN-FLD-03,NH-216 South Coastal,Bapatla,Ongole,15.9044,80.4675,15.5057,80.0499,73.5,Blocked,1.76,588.3,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-03-20,SCN-FLD-03,NH-16 Inland Expressway,Guntur,Ongole,16.3067,80.4365,15.5057,80.0499,108.4,Damaged,0.7,263.2,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-03-21,SCN-FLD-03,NH-16 South Corridor,Ongole,Kavali,15.5057,80.0499,14.9142,79.9944,69.2,Waterlogged,0.47,103.5,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-22,SCN-FLD-03,NH-16 Nellore Approach,Kavali,Nellore,14.9142,79.9944,14.4426,79.9865,56.8,Waterlogged,0.33,91.3,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-03-23,SCN-FLD-03,Coastal State Highway,Ongole,Nellore,15.5057,80.0499,14.4426,79.9865,124.5,Blocked,1.66,982.5,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-03-24,SCN-FLD-03,Inner Ring Bypass,Eluru,Guntur,16.7107,81.0952,16.3067,80.4365,91.2,Operational,0.05,95.4,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-01,SCN-CYC-04,NH-16 Coastal Corridor,Srikakulam,Visakhapatnam,18.2949,83.8938,17.6868,83.2185,104.5,Waterlogged,0.43,160.1,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-02,SCN-CYC-04,NH-16 West Bypass,Visakhapatnam,Anakapalle,17.6868,83.2185,17.6913,83.0039,34.2,Operational,0.19,35.3,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-03,SCN-CYC-04,NH-16 / SH-39 Link,Anakapalle,Kakinada,17.6913,83.0039,16.9891,82.2475,122.8,Operational,0.28,132.4,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-04,SCN-CYC-04,Coastal Beach Road,Visakhapatnam,Kakinada,17.6868,83.2185,16.9891,82.2475,156.4,Damaged,0.84,392.1,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-04-05,SCN-CYC-04,NH-216A Inland Link,Kakinada,Rajahmundry,16.9891,82.2475,17.0005,81.804,64.5,Waterlogged,0.35,105.8,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-06,SCN-CYC-04,NH-216 Delta Highway,Kakinada,Amalapuram,16.9891,82.2475,16.5775,82.0031,58.2,Waterlogged,0.61,89.1,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-07,SCN-CYC-04,SH-102 Konaseema Bridge,Amalapuram,Rajahmundry,16.5775,82.0031,17.0005,81.804,62.4,Operational,0.25,66.5,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-08,SCN-CYC-04,NH-16 Inland Arterial,Rajahmundry,Eluru,17.0005,81.804,16.7107,81.0952,88.6,Operational,0.04,89.7,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-09,SCN-CYC-04,NH-16 Trunk Highway,Eluru,Vijayawada,16.7107,81.0952,16.5062,80.648,59.4,Operational,0.06,58.6,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-10,SCN-CYC-04,NH-216 Coastal Strip,Amalapuram,Machilipatnam,16.5775,82.0031,16.1875,81.1389,118.5,Damaged,1.22,310.9,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-04-11,SCN-CYC-04,SH-44 Inland Connector,Machilipatnam,Eluru,16.1875,81.1389,16.7107,81.0952,74.2,Waterlogged,0.43,123.4,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-12,SCN-CYC-04,NH-65 Evacuation Arterial,Machilipatnam,Vijayawada,16.1875,81.1389,16.5062,80.648,69.8,Waterlogged,0.56,104.8,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-13,SCN-CYC-04,NH-16 Capital Expressway,Vijayawada,Guntur,16.5062,80.648,16.3067,80.4365,34.6,Operational,0.06,35.4,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-14,SCN-CYC-04,SH-48 Krishna Embankment,Vijayawada,Tenali,16.5062,80.648,16.2428,80.64,36.2,Operational,0.05,39.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-15,SCN-CYC-04,SH-2 Inland Link,Tenali,Guntur,16.2428,80.64,16.3067,80.4365,27.4,Operational,0.05,28.9,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-16,SCN-CYC-04,NH-216 Repalle Coastal Rd,Machilipatnam,Bapatla,16.1875,81.1389,15.9044,80.4675,96.4,Damaged,1.4,230.4,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-04-17,SCN-CYC-04,SH-48 North Inland,Bapatla,Tenali,15.9044,80.4675,16.2428,80.64,44.8,Waterlogged,0.55,71.9,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-18,SCN-CYC-04,SH-48 / NH-16 Link,Bapatla,Guntur,15.9044,80.4675,16.3067,80.4365,52.6,Waterlogged,0.52,83.9,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-19,SCN-CYC-04,NH-216 South Coastal,Bapatla,Ongole,15.9044,80.4675,15.5057,80.0499,73.5,Blocked,1.46,567.4,Blocked,Submerged,SYNTHETIC DEMONSTRATION DATA
+RD-04-20,SCN-CYC-04,NH-16 Inland Expressway,Guntur,Ongole,16.3067,80.4365,15.5057,80.0499,108.4,Waterlogged,0.5,183.1,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-21,SCN-CYC-04,NH-16 South Corridor,Ongole,Kavali,15.5057,80.0499,14.9142,79.9944,69.2,Waterlogged,0.46,102.9,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-22,SCN-CYC-04,NH-16 Nellore Approach,Kavali,Nellore,14.9142,79.9944,14.4426,79.9865,56.8,Waterlogged,0.42,92.1,Restricted,Operational,SYNTHETIC DEMONSTRATION DATA
+RD-04-23,SCN-CYC-04,Coastal State Highway,Ongole,Nellore,15.5057,80.0499,14.4426,79.9865,124.5,Damaged,1.07,293.3,Heavy Vehicles Only,Caution,SYNTHETIC DEMONSTRATION DATA
+RD-04-24,SCN-CYC-04,Inner Ring Bypass,Eluru,Guntur,16.7107,81.0952,16.3067,80.4365,91.2,Operational,0.05,93.1,All Vehicles,Operational,SYNTHETIC DEMONSTRATION DATA

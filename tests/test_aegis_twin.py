@@ -1,5 +1,5 @@
 """
-End-to-end automated verification suite for UC-077 – AEGIS TWIN.
+End-to-end automated verification suite for DSSAP — Disaster Decision Support System.
 Tests:
 1. Synthetic dataset generation & schema integrity (all 7 CSVs).
 2. Missing-value handling, imputation, and Scikit-learn severity scoring.

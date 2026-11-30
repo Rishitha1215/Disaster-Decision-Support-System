@@ -1,0 +1,25 @@
+shelter_id,shelter_name,district,latitude,longitude,total_capacity,occupied_capacity,available_capacity,distance_from_affected_area_km,safety_rating,accessibility_status,power_backup,medical_aid_available,data_classification
+SHL-001,Visakhapatnam AU Engineering Relief Hall,Visakhapatnam,17.7312,83.3189,14500,3191,11309,8.4,7.63,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-002,Anakapalle High-Ground Cyclone Shelter,Visakhapatnam,17.6913,83.0039,12000,3527,8473,21.6,8.32,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-003,Gajuwaka Municipal Multi-Purpose Shelter,Visakhapatnam,17.6905,83.2095,9800,3108,6692,11.2,8.45,Operational,Yes,First-Aid,SYNTHETIC DEMONSTRATION DATA
+SHL-004,Kakinada JNTU Elevated Campus Shelter,Kakinada,16.9781,82.241,15200,6352,8848,6.8,8.4,Restricted,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-005,Samalkot Inland Cyclone Complex,Kakinada,17.0531,82.1695,13400,4112,9288,14.5,8.21,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-006,Rajahmundry Godavari High-Bank Shelter,Kakinada,17.0005,81.804,18500,2994,15506,47.2,8.36,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-007,Machilipatnam Collectorate Relief Block,Machilipatnam,16.1782,81.132,11200,4701,6499,5.4,6.95,Operational,Partial,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-008,Gudivada Elevated Community Shelter,Machilipatnam,16.4345,80.9931,14800,5951,8849,31.8,9.15,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-009,Vijayawada Indira Gandhi Stadium Hub,Machilipatnam,16.5028,80.641,22000,9319,12681,62.5,9.52,Damaged,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-010,Bapatla Agricultural College Shelter,Bapatla,15.9085,80.4612,12600,4549,8051,4.9,6.86,Restricted,Partial,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-011,Chirala Inland Polytechnic Shelter,Bapatla,15.8246,80.3522,11800,2781,9019,15.7,8.37,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-012,Tenali Municipal Elevated Relief Centre,Bapatla,16.2428,80.64,15600,6274,9326,38.4,8.74,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-013,Ongole Collectorate Disaster Shelter,Ongole,15.5124,80.0442,11500,3040,8460,7.2,7.94,Damaged,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-014,Addanki Upland Cyclone Shelter,Ongole,15.811,79.9742,9600,3235,6365,35.1,8.06,Operational,Yes,First-Aid,SYNTHETIC DEMONSTRATION DATA
+SHL-015,Kavali Highway Emergency Relief Camp,Ongole,14.9142,79.9944,10400,3367,7033,58.6,9.76,Operational,Yes,First-Aid,SYNTHETIC DEMONSTRATION DATA
+SHL-016,Nellore VSU Campus Cyclone Hub,Nellore,14.4492,79.9718,16400,6724,9676,9.5,8.45,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-017,Gudur Inland Rail-Side Relief Centre,Nellore,14.1463,79.8504,12800,2446,10354,34.2,7.82,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-018,Atmakur Upland Evacuation Complex,Nellore,14.6184,79.6203,10200,2154,8046,42.8,8.91,Operational,Yes,First-Aid,SYNTHETIC DEMONSTRATION DATA
+SHL-019,Srikakulam Ambedkar Auditorium Shelter,Srikakulam,18.2995,83.8891,11800,3215,8585,8.1,8.24,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-020,Tekkali Inland Ridge Relief Complex,Srikakulam,18.6052,84.2341,10500,2011,8489,39.4,9.1,Operational,Yes,First-Aid,SYNTHETIC DEMONSTRATION DATA
+SHL-021,Narasannapeta Highway Relief Hall,Srikakulam,18.4148,84.0437,9400,1792,7608,22.3,8.1,Damaged,Yes,First-Aid,SYNTHETIC DEMONSTRATION DATA
+SHL-022,Amalapuram KIMS Campus Relief Block,Amalapuram,16.5835,82.0085,11400,3502,7898,6.2,7.59,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-023,Ravulapalem Inland Cyclone Centre,Amalapuram,16.7591,81.8414,13900,2527,11373,26.5,8.13,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
+SHL-024,Eluru CRR College Regional Shelter,Amalapuram,16.7107,81.0952,16200,3800,12400,84.0,9.24,Operational,Yes,Yes,SYNTHETIC DEMONSTRATION DATA
