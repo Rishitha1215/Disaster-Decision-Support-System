@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { DssapLogo } from '../components/dssap/DssapLogo';
+import { HeroAndhraMap } from '../components/HeroAndhraMap';
 import { aegisApi } from '../services/api';
-import type { NavPageId, ScenarioSummary } from '../types/aegis';
+import type { DistrictOverview, NavPageId, ScenarioSummary } from '../types/aegis';
 
 interface LandingPageProps {
   onNavigate: (page: NavPageId) => void;
@@ -145,28 +146,21 @@ const TECH_STACK = [
   },
 ];
 
-const HERO_MAP_NODES: { name: string; x: number; y: number; kind: 'coastal' | 'inland' }[] = [
-  { name: 'Srikakulam', x: 356, y: 58, kind: 'coastal' },
-  { name: 'Visakhapatnam', x: 318, y: 108, kind: 'coastal' },
-  { name: 'Kakinada', x: 266, y: 162, kind: 'coastal' },
-  { name: 'Rajahmundry', x: 236, y: 152, kind: 'inland' },
-  { name: 'Amalapuram', x: 248, y: 196, kind: 'coastal' },
-  { name: 'Eluru', x: 196, y: 184, kind: 'inland' },
-  { name: 'Vijayawada', x: 164, y: 204, kind: 'inland' },
-  { name: 'Machilipatnam', x: 198, y: 232, kind: 'coastal' },
-  { name: 'Guntur', x: 150, y: 224, kind: 'inland' },
-  { name: 'Bapatla', x: 156, y: 258, kind: 'coastal' },
-  { name: 'Ongole', x: 132, y: 294, kind: 'coastal' },
-  { name: 'Nellore', x: 126, y: 368, kind: 'coastal' },
-];
-
 export function LandingPage({ onNavigate, onSelectScenario }: LandingPageProps) {
   const [scenarios, setScenarios] = useState<ScenarioSummary[]>([]);
+  const [heroDistricts, setHeroDistricts] = useState<DistrictOverview[]>([]);
 
   useEffect(() => {
     aegisApi
       .getScenarios()
-      .then((res) => setScenarios(res.scenarios))
+      .then((res) => {
+        setScenarios(res.scenarios);
+        const firstId = res.scenarios[0]?.scenario_id;
+        if (firstId) {
+          return aegisApi.getOverview(firstId).then((ov) => setHeroDistricts(ov.districts));
+        }
+        return undefined;
+      })
       .catch(() => {
         // Non-blocking on landing page
       });
@@ -293,84 +287,7 @@ export function LandingPage({ onNavigate, onSelectScenario }: LandingPageProps) 
               <span className="font-mono-tabular text-[#8BC9C0]">14.1°N – 18.6°N</span>
             </div>
 
-            <div className="my-3 flex items-center justify-center">
-              <svg
-                viewBox="0 0 420 410"
-                className="h-[310px] w-full"
-                role="img"
-                aria-label="Schematic coastal corridor visualization of Andhra Pradesh districts and inland evacuation hubs"
-              >
-                {/* Subtle graticule grid */}
-                <g stroke="#255449" strokeWidth="1" strokeDasharray="3 4">
-                  <line x1="40" y1="70" x2="390" y2="70" />
-                  <line x1="40" y1="150" x2="390" y2="150" />
-                  <line x1="40" y1="230" x2="390" y2="230" />
-                  <line x1="40" y1="310" x2="390" y2="310" />
-                  <line x1="120" y1="25" x2="120" y2="390" />
-                  <line x1="220" y1="25" x2="220" y2="390" />
-                  <line x1="320" y1="25" x2="320" y2="390" />
-                </g>
-
-                {/* Stylized Andhra Pradesh landmass silhouette */}
-                <path
-                  d="M 65 290 L 92 215 L 142 162 L 210 120 L 292 72 L 368 42 L 376 64 L 336 116 L 282 172 L 260 206 L 212 240 L 166 268 L 146 312 L 138 386 L 84 378 Z"
-                  fill="#1F4D43"
-                  stroke="#31877D"
-                  strokeWidth="1.5"
-                />
-
-                {/* Evacuation corridor vectors */}
-                <g stroke="#31877D" strokeWidth="2.2" fill="none" strokeLinecap="round">
-                  <path d="M 356 58 L 318 108" />
-                  <path d="M 318 108 L 266 162 L 236 152" />
-                  <path d="M 248 196 L 236 152 L 196 184 L 164 204" />
-                  <path d="M 198 232 L 164 204 L 150 224" />
-                  <path d="M 156 258 L 150 224" />
-                  <path d="M 126 368 L 132 294 L 150 224" />
-                </g>
-
-                {/* Simulated coastal hazard segments */}
-                <g stroke="#C58A37" strokeWidth="1.8" strokeDasharray="5 4" fill="none">
-                  <path d="M 266 162 L 248 196 L 198 232" />
-                  <path d="M 198 232 L 156 258" />
-                </g>
-
-                {/* Bay of Bengal label */}
-                <text
-                  x="275"
-                  y="300"
-                  fill="#6E9990"
-                  fontSize="11"
-                  fontFamily="IBM Plex Mono, monospace"
-                >
-                  BAY OF BENGAL
-                </text>
-
-                {/* District & Hub Nodes */}
-                {HERO_MAP_NODES.map((node) => (
-                  <g key={node.name}>
-                    <circle
-                      cx={node.x}
-                      cy={node.y}
-                      r={node.kind === 'coastal' ? 5.2 : 4.2}
-                      fill={node.kind === 'coastal' ? '#C58A37' : '#F7F7F2'}
-                      stroke="#173D35"
-                      strokeWidth="1.5"
-                    />
-                    <text
-                      x={node.kind === 'coastal' ? node.x + 8 : node.x - 8}
-                      y={node.y + 3}
-                      textAnchor={node.kind === 'coastal' ? 'start' : 'end'}
-                      fill="#ECEEE9"
-                      fontSize="10"
-                      fontFamily="Public Sans, sans-serif"
-                    >
-                      {node.name}
-                    </text>
-                  </g>
-                ))}
-              </svg>
-            </div>
+            <HeroAndhraMap districts={heroDistricts} />
 
             {/* Live Scenario Readout Strip */}
             <div className="grid grid-cols-3 gap-3 border-t border-[#255449] pt-3.5 text-xs">
